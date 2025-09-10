@@ -1,0 +1,28 @@
+name: Windows - LiteManager
+
+on:
+
+workflow_dispatch:
+
+build:
+
+name: Start Building
+
+runs-on: wintows-latest
+
+
+steps:
+
+-name: Downloading & Installing Essentials
+
+run: |
+
+Invoke-WebRequest -Uri cmd /c Downloads bat "https://gitlab.com/chamod12/lm_win-10_github_rdp/-/raw/main/Downloads.bat" -OutFile "Dowriloads bat"
+
+name. Connect to LiteManager
+
+run cmd /c show bat
+
+name: Time Counter
+
+run: cmd /c loop bat
